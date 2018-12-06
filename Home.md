@@ -1,10 +1,10 @@
 Welcome to the paris-js-0918-groupe8-node wiki!
 
-### Listing des routes :
+## LISTING DES ROUTES
 
 
 
-***************************POUR LES COMMENTAIRES**********************************
+### POUR LES COMMENTAIRES
 1. GET /commentaires -> Lister tous les comments 
 2. POST /commentaires -> Ajouter un new comment 
 
