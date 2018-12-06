@@ -22,3 +22,8 @@ INSERT INTO table (champ1, champ2, champ3) VALUES (?, ?, ?)
 UPDATE table SET champs1 = ?, champs2 = ? WHERE id = ?;
 ### DELETE
 A trouver...
+
+## REELLES REQUETES SQL POUR INSERER DANS NOTRE DBB
+
+### Ajouter un article dans conteurDigitalDB
+1. INSERT INTO `article`(`id_article`, `create_date`, `update_date`, `title`, `content`, `blog_status`, `front_page_favorite`) VALUES (null,now(),now(),'Titre article','Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat.','published', 1)
