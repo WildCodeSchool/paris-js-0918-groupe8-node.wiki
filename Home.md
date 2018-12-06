@@ -27,3 +27,6 @@ A trouver...
 
 ### Ajouter un article dans conteurDigitalDB
 INSERT INTO `article`(`id_article`, `create_date`, `update_date`, `title`, `content`, `blog_status`, `front_page_favorite`) VALUES (null,now(),now(),'Titre article','Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat.','published', 1)
+
+### Ajouter un commentaire
+INSERT INTO `comment`(`id_comment`, `create_date`, `update_date`, `content`, `pseudo_anominous`, `mail`, `article_id_article`) VALUES (null,now(),now(),'ceci est mon commentaire','pseudo_xxx','mail@monmail.com',4)
