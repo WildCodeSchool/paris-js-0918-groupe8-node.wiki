@@ -13,10 +13,7 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 5. DELETE /commentaires/:id -> Supprimer le comment numéro :id: 
 
 
-## EXEMPLES DE REQUETES SQL
+## EXAMPLES DE REQUETES SQL
 
 ###PUT
-UPDATE table 
-SET champs1 = ?, 
-champs2 = ? 
-WHERE id = ?;
+UPDATE table SET champs1 = ?, champs2 = ? WHERE id = ?;
