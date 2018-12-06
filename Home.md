@@ -21,7 +21,7 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 ### PUT
 `UPDATE table SET champs1 = ?, champs2 = ? WHERE id = ?;`
 ### DELETE
-A trouver...
+`DELETE FROM table WHERE champs1 = ?;`
 
 ## REELLES REQUETES SQL POUR FAIRE DES TRUCS DANS NOTRE BDD > Dans PHPMyAdmin
 
