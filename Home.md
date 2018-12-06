@@ -1,6 +1,6 @@
 Welcome to the paris-js-0918-groupe8-node wiki!
 
-## LISTING DES ROUTES
+## LISTING DES ROUTES DE l'API
 
 
 
