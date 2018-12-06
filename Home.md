@@ -15,7 +15,7 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 
 ## EXAMPLES DE REQUETES SQL
 ### GET
-SELECT * FROM cookieReceipe
+SELECT * FROM table
 ### POST
 INSERT INTO table (champ1, champ2, champ3) VALUES (?, ?, ?)
 ### PUT
