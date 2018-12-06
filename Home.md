@@ -15,5 +15,5 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 
 ## EXAMPLES DE REQUETES SQL
 
-###PUT
+### PUT
 UPDATE table SET champs1 = ?, champs2 = ? WHERE id = ?;
