@@ -20,5 +20,5 @@ SELECT * FROM table
 INSERT INTO table (champ1, champ2, champ3) VALUES (?, ?, ?)
 ### PUT
 UPDATE table SET champs1 = ?, champs2 = ? WHERE id = ?;
-###DELETE
-A trouver
+### DELETE
+A trouver...
