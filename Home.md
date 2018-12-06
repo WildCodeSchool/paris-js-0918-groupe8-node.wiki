@@ -10,4 +10,13 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 
 3. GET /commentaires/:id -> Afficher le comment numéro :id
 4. PUT /commentaires/:id -> Modifier le comment numéro :id
-5. DELETE /commentaires/:id -> Supprimer le comment numéro :id
+5. DELETE /commentaires/:id -> Supprimer le comment numéro :id: 
+
+
+## EXEMPLES DE REQUETES SQL
+
+###PUT
+UPDATE table 
+SET champs1 = ?, 
+champs2 = ? 
+WHERE id = ?;
