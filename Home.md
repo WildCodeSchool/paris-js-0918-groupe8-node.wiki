@@ -31,8 +31,8 @@ INSERT INTO `article`(`id_article`, `create_date`, `update_date`, `title`, `cont
 ### Ajouter un commentaire
 INSERT INTO `comment`(`id_comment`, `create_date`, `update_date`, `content`, `pseudo_anominous`, `mail`, `article_id_article`) VALUES (null,now(),now(),'ceci est mon commentaire','pseudo_xxx','mail@monmail.com',4)
 
-### Modifier admin >>> il faut augmenter à 100 la longueur du champ "avatar"
+### Modifier admin - PUT >>> il faut augmenter à 100 la longueur du champ "avatar"
 UPDATE admin SET firstname = 'Melanie', lastname = 'DDDDD', mail = 'Melanie@gmail.com', update_date = now(), avatar = 'https://gravatar.com/avatar/30a3ea66aa4cd63712462d3ac08aafb7?s=400&d=robohash&r=x', bio_title = 'Bio de Melanie', bio_content = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.', bio_picture = 'https://unsplash.com/photos/NbPJ8HM-w8c' WHERE id_user = 1;
 
-### Créer admin
+### Ajouter admin - POST
 INSERT INTO admin (id_user, firstname, lastname, mail, create_date, update_date, password, avatar, user_right, bio_title, bio_content, bio_picture) VALUES (null,'Anaïs','LICORNE','anais@gmail.com',now(),now(),'123undeuxtrois','https://gravatar.com/avatar/30a3ea66aa4cd63712462d3ac08aafb7?s=400&d=robohash&r=x','admin','titre article','Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.', 'https://unsplash.com/photos/NbPJ8HM-w8c');
