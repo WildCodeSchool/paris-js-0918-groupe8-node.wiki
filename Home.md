@@ -11,6 +11,7 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 ```json
 [{"id_comment":1,"create_date":"2018-12-06T15:49:46.000Z","update_date":"2018-12-05T23:00:00.000Z","content":"ceci est mon commentaire","pseudo_anominous":"pseudo_xxx","mail":"mail@monmail.com","article_id_article":4}]
 ```
+![](http://localhost:3001/api/commentaires/)
 
 
 2. POST /commentaires -> Ajouter un new comment 
