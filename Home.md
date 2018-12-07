@@ -8,9 +8,9 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 1. GET /commentaires -> Lister tous les commentaires
 * Accessible sur la route : http://localhost:3001/api/commentaires/
 * Format de l'objet renvoyé : 
-```json
+`
 [{"id_comment":1,<br>"create_date":"2018-12-06T15:49:46.000Z",<br>"update_date":"2018-12-05T23:00:00.000Z",<br>"content":"ceci est mon commentaire",<br>"pseudo_anominous":"pseudo_xxx",<br>"mail":"mail@monmail.com",<br>"article_id_article":4}]
-```
+`
 ![](http://localhost:3001/api/commentaires/)
 
 
