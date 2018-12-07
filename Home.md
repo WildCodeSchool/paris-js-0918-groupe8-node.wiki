@@ -23,12 +23,25 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 ```
 
 2. POST /commentaires -> Ajouter un new comment 
-* Accessible sur la route :
-* Format de l'objet renvoyé : 
+* Accessible sur la route : http://localhost:3001/api/commentaires/
+* A besoin des champs suivants : content, pseudo_anominous, mail, article_id_article
 
 3. GET /commentaires/:id -> Afficher le comment numéro :id
-* Accessible sur la route :
+* Accessible sur la route : http://localhost:3001/api/commentaires/1
 * Format de l'objet renvoyé : 
+```json
+[
+  {
+    "id_comment": 1,
+    "create_date": "2018-12-06T15:49:46.000Z",
+    "update_date": "2018-12-05T23:00:00.000Z",
+    "content": "ceci est mon commentaire",
+    "pseudo_anominous": "pseudo_xxx",
+    "mail": "mail@monmail.com",
+    "article_id_article": 4
+  }
+]
+```
 
 4. PUT /commentaires/:id -> Modifier le comment numéro :id
 * Accessible sur la route :
