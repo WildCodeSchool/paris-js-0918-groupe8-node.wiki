@@ -6,7 +6,7 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 1. GET /commentaires 
 * -> Lister tous les commentaires <br>
 ** Accessible sur la route : http://localhost:3001/api/commentaires/
-* -> Afficher 1 commentaire : 
+* -> Afficher 1 commentaire <br>
 ** Accessible sur la route : http://localhost:3001/api/commentaires/1
 * Format de l'objet renvoyé : 
 ```json
