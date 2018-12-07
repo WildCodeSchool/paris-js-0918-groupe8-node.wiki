@@ -9,7 +9,7 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 * Accessible sur la route : http://localhost:3001/api/commentaires/
 * Format de l'objet renvoyé : 
 ```json
-[{"id_comment":1,"create_date":"2018-12-06T15:49:46.000Z","update_date":"2018-12-05T23:00:00.000Z","content":"ceci est mon commentaire","pseudo_anominous":"pseudo_xxx","mail":"mail@monmail.com","article_id_article":4},{"id_comment":3,"create_date":"2018-12-05T23:00:00.000Z","update_date":"2018-12-06T23:00:00.000Z","content":"nouveau contenu","pseudo_anominous":"speudo_du_18","mail":"contact@test.com","article_id_article":1}]
+[{"id_comment":1,"create_date":"2018-12-06T15:49:46.000Z","update_date":"2018-12-05T23:00:00.000Z","content":"ceci est mon commentaire","pseudo_anominous":"pseudo_xxx","mail":"mail@monmail.com","article_id_article":4}]
 ```
 
 
