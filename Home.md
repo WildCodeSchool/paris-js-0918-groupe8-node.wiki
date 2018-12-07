@@ -4,11 +4,11 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 
 ### POUR LES COMMENTAIRES
 1. GET /commentaires 
-* -> Lister tous les commentaires <br>
+* Afficher tous les commentaires <br>
 ** Accessible sur la route : http://localhost:3001/api/commentaires/
-* -> Afficher 1 commentaire <br>
+* Afficher 1 commentaire <br>
 ** Accessible sur la route : http://localhost:3001/api/commentaires/1
-* Format de l'objet renvoyé : 
+** Format de l'objet renvoyé : 
 ```json
 [
   {
@@ -27,31 +27,14 @@ Welcome to the paris-js-0918-groupe8-node wiki!
 * Accessible sur la route : http://localhost:3001/api/commentaires/
 * A besoin des champs suivants : content, pseudo_anominous, mail, article_id_article
 
-3. GET /commentaires/:id -> Afficher le comment numéro :id
-* Accessible sur la route : http://localhost:3001/api/commentaires/1
-* Format de l'objet renvoyé : 
-```json
-[
-  {
-    "id_comment": 1,
-    "create_date": "2018-12-06T15:49:46.000Z",
-    "update_date": "2018-12-05T23:00:00.000Z",
-    "content": "ceci est mon commentaire",
-    "pseudo_anominous": "pseudo_xxx",
-    "mail": "mail@monmail.com",
-    "article_id_article": 4
-  }
-]
-```
-
-4. PUT /commentaires/:id -> Modifier le comment numéro :id
+3. PUT /commentaires/:id -> Modifier le comment numéro :id
 * Accessible sur la route : http://localhost:3001/api/commentaires/:id
 * A besoin des champs suivants : 
 content, 
 id_comment(a insérer dans la route) 
 
 
-5. DELETE /commentaires/:id -> Supprimer le comment numéro :id: 
+4. DELETE /commentaires/:id -> Supprimer le comment numéro :id: 
 * Accessible sur la route : http://localhost:3001/api/commentaires/:id
 * Format de l'objet renvoyé : 
 
