@@ -8,6 +8,9 @@ ROUTE A FAIRE
 * ARTICLES : Accueil > Route qui récupère les services IMAGE + TITLE + CONTENT : GET / PUT > ARTICLE ID 5 / 6 / 7
 * ADMIN : Accueil > Route qui récupère profil admin : PRENOM + NOM + AVATAR + CONTENT_COURT + MAIL + TWEET + LINKEDIN >
 * ADMIN : Accueil > Route NODEMAILER qui envoie un mail avec PRENOM + NOM + EMAIL + ENTREPRISE + MESSAGE
+* ARTICLES : Blog > Route qui récupère tous les articles sauf les art 1 à 7 + AUTEUR : GET
+* COMENTAIRE : Article > Récupérer tout les commentaires lié à un article CONTENT + PSEUDO + IDARTICLE: GET / POST
+
 
 
 
