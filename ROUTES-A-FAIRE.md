@@ -6,7 +6,6 @@ ROUTE A FAIRE
 * ARTICLES : Chartes > Route qui récupère la charte longue TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 4
 * ADMIN : Accueil > Route envoi du livre blanc PRENOM + EMAIL : POST
 * ARTICLES : Accueil > Route qui récupère les services IMAGE + TITLE + CONTENT : GET / PUT > ARTICLE ID 5 / 6 / 7
-
 * ADMIN : Accueil > Route qui récupère profil admin : PRENOM + NOM + AVATAR + CONTENT_COURT + MAIL + TWEET + LINKEDIN >
 * ADMIN : Accueil > Route NODEMAILER qui envoie un mail avec PRENOM + NOM + EMAIL + ENTREPRISE + MESSAGE
 
