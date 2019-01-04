@@ -4,13 +4,9 @@
 
 ## MODIFICATIONS TABLES EFFECTUEES
 * ARTICLES : Ajout colonne main_picture
-...ALTER TABLE `article` 
-ADD `main_picture` 
-VARCHAR(100) 
-CHARACTER SET utf8 COLLATE utf8_unicode_520_ci 
-NULL 
-AFTER `content`;
-...
+ALTER TABLE `article` ADD `main_picture` VARCHAR(100) CHARACTER SET utf8 COLLATE utf8_unicode_520_ci NULL AFTER `content`;
+* FORM : table à créer avec id, mail, prénom
+* COMMENT : modifier longueur saisie
 
 # A FAIRE
 ## ROUTES
@@ -42,8 +38,6 @@ AFTER `content`;
 * RECHERCHE : Bonus +
 
 ### MODIFICATIONS TABLES A FAIRE
-* FORM : table à créer avec id, mail, prénom
-* COMMENT : modifier longueur saisie
 * ADMIN : encodage password
 
 
