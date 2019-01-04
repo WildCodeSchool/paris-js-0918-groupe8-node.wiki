@@ -1,7 +1,8 @@
-# ROUTES FAITES
+# FAIT
+## ROUTES REALISEES
 * ARTICLES : Accueil > Route pour phrase ACCROCHE : TITRE + CONTENT (+ MAIN_PICTURE)  : GET / PUT > ARTICLE ID 1
 
-### MODIFICATIONS TABLES EFFECTUEES
+## MODIFICATIONS TABLES EFFECTUEES
 * ARTICLES : Ajout colonne main_picture
 ...ALTER TABLE `article` 
 ADD `main_picture` 
@@ -11,8 +12,9 @@ NULL
 AFTER `content`;
 ...
 
-# ROUTES A FAIRE
-## FRONT
+# A FAIRE
+## ROUTES
+### FRONT
 * ARTICLES : Accueil > Route qui récupère la CHARTE COURTE : TITLE + CONTENT : GET / PUT > ARTICLE ID 2
 * ARTICLES : Accueil > Route qui récupère la CHARTE LONGUE : TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 3
 * ARTICLES : Accueil > Route qui récupère la NEWSLETTER : TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 4
@@ -27,8 +29,8 @@ AFTER `content`;
 * COMMENTAIRES > 1 route qui affiche les commentaires en attente de validation avec TITRE ARTICLE correspondant > GET / PUT / DELETE
 * COMMENTAIRES > 1 route qui affiche les commentaires validés avec TITRE ARTICLE correspondant > GET / PUT / DELETE
 
-## BACKOFFICE
-### ACCUEIL : 
+### BACKOFFICE
+ ACCUEIL : 
 * Commentaires en attente de validation
 * Articles non publiés
 * Articles favoris (même route que front)
