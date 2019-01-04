@@ -1,6 +1,16 @@
 ### ROUTES FAITES
 * ARTICLES : Accueil > Route pour phrase ACCROCHE : TITRE + CONTENT (+ MAIN_PICTURE)  : GET / PUT > ARTICLE ID 1
 
+### MODIFICATIONS TABLES EFFECTUEES
+* ARTICLES : Ajout colonne main_picture
+...ALTER TABLE `article` 
+ADD `main_picture` 
+VARCHAR(100) 
+CHARACTER SET utf8 COLLATE utf8_unicode_520_ci 
+NULL 
+AFTER `content`;
+...
+
 ### ROUTES A FAIRE
 ## FRONT
 * ARTICLES : Accueil > Route qui récupère la CHARTE COURTE : TITLE + CONTENT : GET / PUT > ARTICLE ID 2
@@ -17,9 +27,6 @@
 * COMMENTAIRES > 1 route qui affiche les commentaires en attente de validation avec TITRE ARTICLE correspondant > GET / PUT / DELETE
 * COMMENTAIRES > 1 route qui affiche les commentaires validés avec TITRE ARTICLE correspondant > GET / PUT / DELETE
 
-
-
-
 ## BACKOFFICE
 ### ACCUEIL : 
 * Commentaires en attente de validation
@@ -32,7 +39,9 @@
 
 * RECHERCHE : Bonus +
 
-
+### MODIFICATIONS TABLES A FAIRE
+* FORM : table à créer avec id, mail, prénom
+* COMMENT : modifier longueur saisie
 
 
 
