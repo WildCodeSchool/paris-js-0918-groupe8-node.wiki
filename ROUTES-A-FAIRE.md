@@ -44,6 +44,7 @@ AFTER `content`;
 ### MODIFICATIONS TABLES A FAIRE
 * FORM : table à créer avec id, mail, prénom
 * COMMENT : modifier longueur saisie
+* ADMIN : encodage password
 
 
 
