@@ -23,13 +23,13 @@ ALTER TABLE `article` ADD `main_picture` VARCHAR(100) CHARACTER SET utf8 COLLATE
 ### FRONT
 * ARTICLES : Accueil > Route qui récupère les 3 articles favoris : IMAGE + TITLE + CONTENT + AUTEUR : GET / PUT 
 
-* ADMIN : Accueil > Route envoi du livre blanc PRENOM + EMAIL : POST
-* ADMIN > 1 route GET MAIL + PASSWORD
-* ADMIN : Accueil > Route qui récupère bio profil admin : PRENOM + NOM + AVATAR + CONTENT_COURT + CONTENT + MAIL + TWEET + LINKEDIN > GET / PUT / POST
-* ADMIN : Accueil > Route NODEMAILER qui envoie un mail avec PRENOM + NOM + EMAIL + ENTREPRISE + MESSAGE
+* ADMIN LOGIN > 1 route GET MAIL + PASSWORD
+* ADMIN : Accueil > Route bio admin : PRENOM + NOM + AVATAR + CONTENT_COURT + CONTENT + MAIL + TWEET + LINKEDIN > GET / PUT / POST
+* FORM : Accueil > Route envoi du livre blanc PRENOM + EMAIL : POST
+* FORM : Accueil > Route NODEMAILER qui envoie un mail avec PRENOM + NOM + EMAIL + ENTREPRISE + MESSAGE
 * COMMENTAIRES : Article > Récupérer tout les commentaires lié à un article CONTENT + PSEUDO + IDARTICLE: GET / POST
-* COMMENTAIRES > 1 route qui affiche les commentaires en attente de validation avec TITRE ARTICLE correspondant > GET / PUT / DELETE
-* COMMENTAIRES > 1 route qui affiche les commentaires validés avec TITRE ARTICLE correspondant > GET / PUT / DELETE
+* COMMENTAIRES > route commentaires en attente de validation avec TITRE ARTICLE correspondant > GET / PUT / DELETE
+* COMMENTAIRES > route commentaires validés avec TITRE ARTICLE correspondant > GET / PUT / DELETE
 
 ### BACKOFFICE
  ACCUEIL : 
