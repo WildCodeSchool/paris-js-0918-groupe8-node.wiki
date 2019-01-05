@@ -4,6 +4,8 @@
 * ARTICLES : Accueil > Route qui récupère la CHARTE COURTE : TITLE + CONTENT : GET / PUT > ARTICLE ID 2
 * ARTICLES : Accueil > Route qui récupère la CHARTE LONGUE : TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 3
 * ARTICLES : Accueil > Route qui récupère la NEWSLETTER : TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 4
+* ARTICLES : Accueil > Route qui récupère les SERVICES : IMAGE + TITLE + CONTENT : GET / PUT > ARTICLE ID 5 / 6 / 7
+* ARTICLES : Blog > Route qui récupère tous les articles supérieurs à 9 (2 chiffres) + AUTEUR : GET
 
 
 ## TABLES MODIFIEES 
@@ -14,13 +16,13 @@ ALTER TABLE `article` ADD `main_picture` VARCHAR(100) CHARACTER SET utf8 COLLATE
 
 
 # EN COURS
-* ARTICLES : Accueil > Route qui récupère les SERVICES : IMAGE + TITLE + CONTENT : GET / PUT > ARTICLE ID 5 / 6 / 7
+
 
 # A FAIRE
 ## ROUTES
 ### FRONT
 * ARTICLES : Accueil > Route qui récupère les 3 articles favoris : IMAGE + TITLE + CONTENT + AUTEUR : GET / PUT 
-* ARTICLES : Blog > Route qui récupère tous les articles sauf les art 1 à 7 + AUTEUR : GET
+
 * ADMIN : Accueil > Route envoi du livre blanc PRENOM + EMAIL : POST
 * ADMIN > 1 route GET MAIL + PASSWORD
 * ADMIN : Accueil > Route qui récupère bio profil admin : PRENOM + NOM + AVATAR + CONTENT_COURT + CONTENT + MAIL + TWEET + LINKEDIN > GET / PUT / POST
