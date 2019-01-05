@@ -8,9 +8,11 @@ ALTER TABLE `article` ADD `main_picture` VARCHAR(100) CHARACTER SET utf8 COLLATE
 * FORM : table à créer avec id, mail, prénom
 * COMMENT : modifier longueur saisie
 
+
 # EN COURS
 * ARTICLES : Accueil > Route qui récupère la CHARTE COURTE : TITLE + CONTENT : GET / PUT > ARTICLE ID 2
 * ARTICLES : Accueil > Route qui récupère la CHARTE LONGUE : TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 3
+
 
 # A FAIRE
 ## ROUTES
