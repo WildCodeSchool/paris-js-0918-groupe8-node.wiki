@@ -3,6 +3,8 @@
 * ARTICLES : Accueil > Route pour phrase ACCROCHE : TITRE + CONTENT (+ MAIN_PICTURE)  : GET / PUT > ARTICLE ID 1
 * ARTICLES : Accueil > Route qui récupère la CHARTE COURTE : TITLE + CONTENT : GET / PUT > ARTICLE ID 2
 * ARTICLES : Accueil > Route qui récupère la CHARTE LONGUE : TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 3
+* ARTICLES : Accueil > Route qui récupère la NEWSLETTER : TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 4
+
 
 ## TABLES MODIFIEES 
 * ARTICLES : Ajout colonne main_picture
@@ -12,13 +14,11 @@ ALTER TABLE `article` ADD `main_picture` VARCHAR(100) CHARACTER SET utf8 COLLATE
 
 
 # EN COURS
-* ARTICLES : Accueil > Route qui récupère la NEWSLETTER : TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 4
-
+* ARTICLES : Accueil > Route qui récupère les SERVICES : IMAGE + TITLE + CONTENT : GET / PUT > ARTICLE ID 5 / 6 / 7
 
 # A FAIRE
 ## ROUTES
 ### FRONT
-* ARTICLES : Accueil > Route qui récupère les SERVICES : IMAGE + TITLE + CONTENT : GET / PUT > ARTICLE ID 5 / 6 / 7
 * ARTICLES : Accueil > Route qui récupère les 3 articles favoris : IMAGE + TITLE + CONTENT + AUTEUR : GET / PUT 
 * ARTICLES : Blog > Route qui récupère tous les articles sauf les art 1 à 7 + AUTEUR : GET
 * ADMIN : Accueil > Route envoi du livre blanc PRENOM + EMAIL : POST
