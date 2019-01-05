@@ -2,7 +2,7 @@
 ## ROUTES REALISEES
 * ARTICLES : Accueil > Route pour phrase ACCROCHE : TITRE + CONTENT (+ MAIN_PICTURE)  : GET / PUT > ARTICLE ID 1
 
-## MODIFICATIONS TABLES EFFECTUEES
+## TABLES MODIFIEES 
 * ARTICLES : Ajout colonne main_picture
 ALTER TABLE `article` ADD `main_picture` VARCHAR(100) CHARACTER SET utf8 COLLATE utf8_unicode_520_ci NULL AFTER `content`;
 * FORM : table à créer avec id, mail, prénom
