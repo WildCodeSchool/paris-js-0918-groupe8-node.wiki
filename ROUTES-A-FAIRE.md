@@ -1,18 +1,22 @@
 # FAIT
 ## ROUTES REALISEES
+### NODE MYSQL
 * ARTICLES : Accueil > Route pour phrase ACCROCHE : TITRE + CONTENT (+ MAIN_PICTURE)  : GET / PUT > ARTICLE ID 1
 * ARTICLES : Accueil > Route qui récupère la CHARTE COURTE : TITLE + CONTENT : GET / PUT > ARTICLE ID 2
 * ARTICLES : Accueil > Route qui récupère la CHARTE LONGUE : TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 3
 * ARTICLES : Accueil > Route qui récupère la NEWSLETTER : TITLE + CONTENT + PICTURE : GET / PUT > ARTICLE ID 4
 * ARTICLES : Accueil > Route qui récupère les SERVICES : IMAGE + TITLE + CONTENT : GET / PUT > ARTICLE ID 5 / 6 / 7
-* ARTICLES : Blog > Route qui récupère tous les articles supérieurs à 9 (2 chiffres) + AUTEUR : GET
+* ARTICLES : Blog > Route qui récupère tous les articles supérieurs à 9 (2 chiffres) + AUTEUR > GET + PUT
+* ADMIN : Accueil > Route bio admin : PRENOM + NOM + AVATAR + CONTENT_COURT + CONTENT + MAIL + TWEET + LINKEDIN > GET + PUT + POST
 
+### REACT
+* ARTICLES : Accueil > Route qui récupère les 3 articles favoris : IMAGE + TITLE + CONTENT + AUTEUR + BLOG_STATUS + FRONT_PAGE_FAVORITE
 
 ## TABLES MODIFIEES 
-* ARTICLES : Ajout colonne main_picture
-ALTER TABLE `article` ADD `main_picture` VARCHAR(100) CHARACTER SET utf8 COLLATE utf8_unicode_520_ci NULL AFTER `content`;
+* ARTICLES : Ajout colonnes : main_picture, short_content
+* ADMIN : Ajout colonnes : bio_content_short, linkedin, twitter 
 * FORM : table à créer avec id, mail, prénom
-* COMMENT : modifier longueur saisie
+* COMMENT : content longtext
 
 
 # EN COURS
@@ -21,8 +25,6 @@ ALTER TABLE `article` ADD `main_picture` VARCHAR(100) CHARACTER SET utf8 COLLATE
 # A FAIRE
 ## ROUTES
 ### FRONT
-* ARTICLES : Accueil > Route qui récupère les 3 articles favoris : IMAGE + TITLE + CONTENT + AUTEUR : GET / PUT 
-
 * ADMIN LOGIN > 1 route GET MAIL + PASSWORD
 * ADMIN : Accueil > Route bio admin : PRENOM + NOM + AVATAR + CONTENT_COURT + CONTENT + MAIL + TWEET + LINKEDIN > GET / PUT / POST
 * FORM : Accueil > Route envoi du livre blanc PRENOM + EMAIL : POST
